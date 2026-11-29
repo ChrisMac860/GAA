@@ -1,19 +1,5 @@
 [
   {
-    "away": "Caherlistrane",
-    "competition": "Connacht GAA Club Intermediate Football Championship - Final",
-    "date": "2026-11-28",
-    "home": "Curry/Curraigh",
-    "id": "prov-httpsconnachtgaaiefixtures-results-20261128-1300-connacht-gaa-club-intermediate-football-championship-final-currycurraigh-caherlistrane",
-    "score": "1-11 \u0013 1-12",
-    "search_index": "curry curraigh caherlistrane connacht gaa club intermediate football championship - final markievicz park sligo curry curraigh caherlistrane connacht gaa club intermediate football championship - final markievicz park sligo",
-    "source": "scraper",
-    "status": "FT",
-    "time": "13:00",
-    "updated_at": "2026-11-28T23:24:41Z",
-    "venue": "Markievicz Park, Sligo"
-  },
-  {
     "away": "Salthill-Knocknacarra",
     "competition": "Connacht GAA Club Senior Football Championship - Final",
     "date": "2026-11-29",
@@ -24,7 +10,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "13:00",
-    "updated_at": "2026-11-28T23:24:41Z",
+    "updated_at": "2026-11-29T15:08:42Z",
     "venue": "Hastings Insurance MacHale Park, Castlebar"
   },
   {
@@ -38,7 +24,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "13:00",
-    "updated_at": "2026-11-28T23:24:41Z",
+    "updated_at": "2026-11-29T15:08:42Z",
     "venue": "Fr. O'Hara Park, Charlestown"
   },
   {
@@ -52,7 +38,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "17:00",
-    "updated_at": "2026-11-28T23:24:15Z",
+    "updated_at": "2026-11-29T15:08:16Z",
     "venue": "O'Neills Healy Park, Omagh"
   },
   {
@@ -66,7 +52,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "13:00",
-    "updated_at": "2026-11-28T23:24:15Z",
+    "updated_at": "2026-11-29T15:08:16Z",
     "venue": "TBC"
   },
   {
@@ -80,7 +66,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "15:30",
-    "updated_at": "2026-11-28T23:24:15Z",
+    "updated_at": "2026-11-29T15:08:16Z",
     "venue": "Kingspan Breffni, Cavan"
   }
 ]
