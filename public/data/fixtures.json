@@ -1,33 +1,5 @@
 [
   {
-    "away": "Headford",
-    "competition": "Connacht GAA Club Junior Football Championship - Final",
-    "date": "2026-12-05",
-    "home": "Ardagh",
-    "id": "prov-httpsconnachtgaaiefixtures-results-20261205-1300-connacht-gaa-club-junior-football-championship-final-ardagh-headford",
-    "score": "4-6 \u0013 0-16",
-    "search_index": "ardagh headford connacht gaa club junior football championship - final fr o hara park charlestown ardagh headford connacht gaa club junior football championship - final fr o hara park charlestown",
-    "source": "scraper",
-    "status": "FT",
-    "time": "13:00",
-    "updated_at": "2026-12-05T23:51:36Z",
-    "venue": "Fr. O'Hara Park, Charlestown"
-  },
-  {
-    "away": "Naomh Peadar",
-    "competition": "2026 Ulster GAA Football Intermediate Club Championship - Final",
-    "date": "2026-12-05",
-    "home": "Naomh Pádraig Uisce Chaoin",
-    "id": "prov-httpsulstergaaiefixtures-results-20261205-1700-2026-ulster-gaa-football-intermediate-club-championship-final-naomh-padraig-ui-naomh-peadar",
-    "score": "3-10 \u0013 2-12",
-    "search_index": "naomh padraig uisce chaoin naomh peadar 2026 ulster gaa football intermediate club championship - final o neills healy park omagh saint padraig uisce chaoin saint peadar 2026 ulster gaa football intermediate club championship - final o neills healy park omagh",
-    "source": "scraper",
-    "status": "FT",
-    "time": "17:00",
-    "updated_at": "2026-12-05T23:51:09Z",
-    "venue": "O'Neills Healy Park, Omagh"
-  },
-  {
     "away": "Drumhowan",
     "competition": "2026 Ulster GAA Football Junior Club Championship - Twinning Football Final",
     "date": "2026-12-06",
@@ -38,7 +10,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "13:00",
-    "updated_at": "2026-12-05T23:51:09Z",
+    "updated_at": "2026-12-06T15:17:35Z",
     "venue": "TBC"
   },
   {
@@ -52,7 +24,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "15:30",
-    "updated_at": "2026-12-05T23:51:09Z",
+    "updated_at": "2026-12-06T15:17:35Z",
     "venue": "Kingspan Breffni, Cavan"
   },
   {
@@ -66,7 +38,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "19:00",
-    "updated_at": "2026-12-05T23:51:36Z",
+    "updated_at": "2026-12-06T15:18:01Z",
     "venue": "Connacht GAA Centre"
   },
   {
@@ -80,7 +52,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "20:15",
-    "updated_at": "2026-12-05T23:51:36Z",
+    "updated_at": "2026-12-06T15:18:01Z",
     "venue": "Connacht GAA Centre"
   }
 ]
