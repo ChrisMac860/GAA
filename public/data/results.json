@@ -10,7 +10,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "13:00",
-    "updated_at": "2026-12-09T03:17:34Z",
+    "updated_at": "2026-12-09T20:00:53Z",
     "venue": "Markievicz Park, Sligo"
   },
   {
@@ -24,7 +24,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "13:00",
-    "updated_at": "2026-12-09T03:17:34Z",
+    "updated_at": "2026-12-09T20:00:53Z",
     "venue": "Hastings Insurance MacHale Park, Castlebar"
   },
   {
@@ -38,7 +38,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "13:00",
-    "updated_at": "2026-12-09T03:17:34Z",
+    "updated_at": "2026-12-09T20:00:53Z",
     "venue": "Fr. O'Hara Park, Charlestown"
   },
   {
@@ -52,8 +52,22 @@
     "source": "scraper",
     "status": "FT",
     "time": "17:00",
-    "updated_at": "2026-12-09T03:17:08Z",
+    "updated_at": "2026-12-09T20:00:26Z",
     "venue": "O'Neills Healy Park, Omagh"
+  },
+  {
+    "away": "Drumhowan",
+    "competition": "2026 Ulster GAA Football Junior Club Championship - Twinning Football Final",
+    "date": "2026-12-06",
+    "home": "Sean McDermotts",
+    "id": "prov-httpsulstergaaiefixtures-results-20261206-1300-2026-ulster-gaa-football-junior-club-championship-twinning-football-final-sean-mcdermotts-drumhowan",
+    "score": "3-11 \u0013 2-16",
+    "search_index": "sean mcdermotts drumhowan 2026 ulster gaa football junior club championship - twinning football final tbc sean mcdermotts drumhowan 2026 ulster gaa football junior club championship - twinning football final tbc",
+    "source": "scraper",
+    "status": "FT",
+    "time": "13:00",
+    "updated_at": "2026-12-09T20:00:26Z",
+    "venue": "TBC"
   },
   {
     "away": "Scotstown",
@@ -66,7 +80,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "15:30",
-    "updated_at": "2026-12-09T03:17:08Z",
+    "updated_at": "2026-12-09T20:00:26Z",
     "venue": "Kingspan Breffni, Cavan"
   }
 ]
