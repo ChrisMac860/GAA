@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "away": "Westport GAA",
+    "competition": "Connacht GAA Special Second Team Competition 2026 - Cup Division 1 - Final",
+    "date": "2026-12-18",
+    "home": "Knockmore",
+    "id": "prov-httpsconnachtgaaiefixtures-results-20261218-1930-connacht-gaa-special-second-team-competition-2026-cup-division-1-final-knockmore-westport-gaa",
+    "score": "0-0 \u0013 0-0",
+    "search_index": "knockmore westport gaa connacht gaa special second team competition 2026 - cup division 1 - final connacht gaa centre knockmore westport gaa connacht gaa special second team competition 2026 - cup division 1 - final connacht gaa centre",
+    "source": "scraper",
+    "status": "FT",
+    "time": "19:30",
+    "updated_at": "2026-12-16T16:45:01Z",
+    "venue": "Connacht GAA Centre"
+  }
+]
