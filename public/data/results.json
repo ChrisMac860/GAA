@@ -10,7 +10,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "13:00",
-    "updated_at": "2026-12-15T00:40:33Z",
+    "updated_at": "2026-12-16T01:56:57Z",
     "venue": "Fr. O'Hara Park, Charlestown"
   },
   {
@@ -24,7 +24,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "17:00",
-    "updated_at": "2026-12-15T00:40:05Z",
+    "updated_at": "2026-12-16T01:56:30Z",
     "venue": "O'Neills Healy Park, Omagh"
   },
   {
@@ -38,7 +38,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "13:00",
-    "updated_at": "2026-12-15T00:40:05Z",
+    "updated_at": "2026-12-16T01:56:30Z",
     "venue": "TBC"
   },
   {
@@ -52,22 +52,8 @@
     "source": "scraper",
     "status": "FT",
     "time": "15:30",
-    "updated_at": "2026-12-15T00:40:05Z",
+    "updated_at": "2026-12-16T01:56:30Z",
     "venue": "Kingspan Breffni, Cavan"
-  },
-  {
-    "away": "Westport GAA",
-    "competition": "Connacht GAA Special Second Team Competition 2026 - Cup Division 1 - Semi-Final 1",
-    "date": "2026-12-15",
-    "home": "Tuam Stars",
-    "id": "prov-httpsconnachtgaaiefixtures-results-20261215-2015-connacht-gaa-special-second-team-competition-2026-cup-division-1-semi-final-1-tuam-stars-westport-gaa",
-    "score": "0-0 \u0013 0-0",
-    "search_index": "tuam stars westport gaa connacht gaa special second team competition 2026 - cup division 1 - semi-final 1 connacht gaa centre tuam stars westport gaa connacht gaa special second team competition 2026 - cup division 1 - semi-final 1 connacht gaa centre",
-    "source": "scraper",
-    "status": "FT",
-    "time": "20:15",
-    "updated_at": "2026-12-15T00:40:33Z",
-    "venue": "Connacht GAA Centre"
   },
   {
     "away": "Annaghdown",
@@ -75,12 +61,12 @@
     "date": "2026-12-15",
     "home": "Knockmore",
     "id": "prov-httpsconnachtgaaiefixtures-results-20261215-2015-connacht-gaa-special-second-team-competition-2026-cup-division-1-semi-final-2-knockmore-annaghdown",
-    "score": "0-0 \u0013 0-0",
+    "score": "7-19 \u0013 0-11",
     "search_index": "knockmore annaghdown connacht gaa special second team competition 2026 - cup division 1 - semi-final 2 connacht gaa centre knockmore annaghdown connacht gaa special second team competition 2026 - cup division 1 - semi-final 2 connacht gaa centre",
     "source": "scraper",
     "status": "FT",
     "time": "20:15",
-    "updated_at": "2026-12-15T00:40:33Z",
+    "updated_at": "2026-12-16T01:56:57Z",
     "venue": "Connacht GAA Centre"
   }
 ]
