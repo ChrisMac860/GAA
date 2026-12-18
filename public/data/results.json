@@ -10,7 +10,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "13:00",
-    "updated_at": "2026-12-17T21:49:15Z",
+    "updated_at": "2026-12-18T12:01:46Z",
     "venue": "Fr. O'Hara Park, Charlestown"
   },
   {
@@ -24,7 +24,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "17:00",
-    "updated_at": "2026-12-17T21:48:49Z",
+    "updated_at": "2026-12-18T12:01:20Z",
     "venue": "O'Neills Healy Park, Omagh"
   },
   {
@@ -38,7 +38,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "13:00",
-    "updated_at": "2026-12-17T21:48:49Z",
+    "updated_at": "2026-12-18T12:01:20Z",
     "venue": "TBC"
   },
   {
@@ -52,7 +52,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "15:30",
-    "updated_at": "2026-12-17T21:48:49Z",
+    "updated_at": "2026-12-18T12:01:20Z",
     "venue": "Kingspan Breffni, Cavan"
   },
   {
@@ -66,7 +66,21 @@
     "source": "scraper",
     "status": "FT",
     "time": "20:15",
-    "updated_at": "2026-12-17T21:49:15Z",
+    "updated_at": "2026-12-18T12:01:46Z",
+    "venue": "Connacht GAA Centre"
+  },
+  {
+    "away": "Westport GAA",
+    "competition": "Connacht GAA Special Second Team Competition 2026 - Cup Division 1 - Final",
+    "date": "2026-12-18",
+    "home": "Knockmore",
+    "id": "prov-httpsconnachtgaaiefixtures-results-20261218-1930-connacht-gaa-special-second-team-competition-2026-cup-division-1-final-knockmore-westport-gaa",
+    "score": "0-0 \u0013 0-0",
+    "search_index": "knockmore westport gaa connacht gaa special second team competition 2026 - cup division 1 - final connacht gaa centre knockmore westport gaa connacht gaa special second team competition 2026 - cup division 1 - final connacht gaa centre",
+    "source": "scraper",
+    "status": "FT",
+    "time": "19:30",
+    "updated_at": "2026-12-18T12:01:46Z",
     "venue": "Connacht GAA Centre"
   }
 ]
