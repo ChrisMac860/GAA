@@ -10,8 +10,36 @@
     "source": "scraper",
     "status": "FT",
     "time": "13:30",
-    "updated_at": "2026-12-21T14:21:21Z",
+    "updated_at": "2026-12-22T00:05:07Z",
     "venue": "Garvaghey"
+  },
+  {
+    "away": "Limerick",
+    "competition": "Fix &amp; Res Carousel",
+    "date": "2027-01-02",
+    "home": "2027 McGrath Cup Senior Football &#8211; Tipperary",
+    "id": "tribe-httpsmunstergaaie-20270102-1400-fix-amp-res-carousel-2027-mcgrath-cup-limerick",
+    "score": "",
+    "search_index": "2027 mcgrath cup senior football 8211 tipperary limerick fix amp res carousel ardfinnan 2027 mcgrath cup senior football 8211 tipperary limerick fix amp res carousel ardfinnan",
+    "source": "scraper",
+    "status": "scheduled",
+    "time": "14:00",
+    "updated_at": "2026-12-22T00:05:41Z",
+    "venue": "Ardfinnan"
+  },
+  {
+    "away": "Clare",
+    "competition": "Fix &amp; Res Carousel",
+    "date": "2027-01-02",
+    "home": "2027 McGrath Cup Senior Football &#8211; Kerry",
+    "id": "tribe-httpsmunstergaaie-20270102-1400-fix-amp-res-carousel-2027-mcgrath-cup-clare",
+    "score": "",
+    "search_index": "2027 mcgrath cup senior football 8211 kerry clare fix amp res carousel austin stack park tralee 2027 mcgrath cup senior football 8211 kerry clare fix amp res carousel austin stack park tralee",
+    "source": "scraper",
+    "status": "scheduled",
+    "time": "14:00",
+    "updated_at": "2026-12-22T00:05:41Z",
+    "venue": "Austin Stack Park Tralee"
   },
   {
     "away": "Leitrim",
@@ -24,7 +52,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "17:00",
-    "updated_at": "2026-12-21T14:21:48Z",
+    "updated_at": "2026-12-22T00:05:36Z",
     "venue": "Connacht GAA Centre"
   },
   {
@@ -38,7 +66,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "13:00",
-    "updated_at": "2026-12-21T14:21:48Z",
+    "updated_at": "2026-12-22T00:05:36Z",
     "venue": "Connacht GAA Centre"
   },
   {
@@ -52,7 +80,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "13:30",
-    "updated_at": "2026-12-21T14:21:21Z",
+    "updated_at": "2026-12-22T00:05:07Z",
     "venue": "Find Insurance Owenbeg"
   },
   {
@@ -66,7 +94,21 @@
     "source": "scraper",
     "status": "FT",
     "time": "13:30",
-    "updated_at": "2026-12-21T14:21:48Z",
+    "updated_at": "2026-12-22T00:05:36Z",
     "venue": "Connacht GAA Centre"
+  },
+  {
+    "away": "Down",
+    "competition": "2027 Ulster GAA Conor McGurk Cup - Cup Division 1 - Quarter Final",
+    "date": "2027-01-05",
+    "home": "Queens University",
+    "id": "prov-httpsulstergaaiefixtures-results-20270105-1930-2027-ulster-gaa-conor-mcgurk-cup-cup-division-1-quarter-final-queens-universit-down",
+    "score": "0-0 \u0013 0-0",
+    "search_index": "queens university down 2027 ulster gaa conor mcgurk cup - cup division 1 - quarter final queens university belfast queens university down 2027 ulster gaa conor mcgurk cup - cup division 1 - quarter final queens university belfast",
+    "source": "scraper",
+    "status": "FT",
+    "time": "19:30",
+    "updated_at": "2026-12-22T00:05:07Z",
+    "venue": "Queens University, Belfast"
   }
 ]
