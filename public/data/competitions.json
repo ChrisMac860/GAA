@@ -14,6 +14,13 @@
     "slug": "fbd-insurance-connacht-gaa-senior-football-competition-2027-league-division-1-1"
   },
   {
+    "first_kickoff": "2027-01-05T19:30:00Z",
+    "match_count": 2,
+    "name": "2027 Ulster GAA Conor McGurk Cup - Cup Division 1 - Quarter Final",
+    "popularity": 110,
+    "slug": "2027-ulster-gaa-conor-mcgurk-cup-cup-division-1-quarter-final"
+  },
+  {
     "first_kickoff": "2027-01-03T13:00:00Z",
     "match_count": 1,
     "name": "FBD Insurance Connacht GAA Senior Football Competition 2027 - League Division 1 - 2",
@@ -21,17 +28,17 @@
     "slug": "fbd-insurance-connacht-gaa-senior-football-competition-2027-league-division-1-2"
   },
   {
-    "first_kickoff": "2027-01-05T19:30:00Z",
-    "match_count": 1,
-    "name": "2027 Ulster GAA Conor McGurk Cup - Cup Division 1 - Quarter Final",
-    "popularity": 110,
-    "slug": "2027-ulster-gaa-conor-mcgurk-cup-cup-division-1-quarter-final"
-  },
-  {
     "first_kickoff": "2027-01-02T14:00:00Z",
     "match_count": 2,
     "name": "Fix &amp; Res Carousel",
     "popularity": 0,
     "slug": "fix-amp-res-carousel"
+  },
+  {
+    "first_kickoff": "2027-01-06T19:00:00Z",
+    "match_count": 2,
+    "name": "Football",
+    "popularity": 0,
+    "slug": "football"
   }
 ]
