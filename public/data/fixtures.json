@@ -10,36 +10,8 @@
     "source": "scraper",
     "status": "FT",
     "time": "13:30",
-    "updated_at": "2026-12-24T22:30:52Z",
+    "updated_at": "2026-12-25T13:07:10Z",
     "venue": "Garvaghey"
-  },
-  {
-    "away": "Clare",
-    "competition": "Fix &amp; Res Carousel",
-    "date": "2027-01-02",
-    "home": "2027 McGrath Cup Senior Football &#8211; Kerry",
-    "id": "tribe-httpsmunstergaaie-20270102-1400-fix-amp-res-carousel-2027-mcgrath-cup-clare",
-    "score": "",
-    "search_index": "2027 mcgrath cup senior football 8211 kerry clare fix amp res carousel austin stack park tralee 2027 mcgrath cup senior football 8211 kerry clare fix amp res carousel austin stack park tralee",
-    "source": "scraper",
-    "status": "scheduled",
-    "time": "14:00",
-    "updated_at": "2026-12-24T22:31:23Z",
-    "venue": "Austin Stack Park Tralee"
-  },
-  {
-    "away": "Limerick",
-    "competition": "Fix &amp; Res Carousel",
-    "date": "2027-01-02",
-    "home": "2027 McGrath Cup Senior Football &#8211; Tipperary",
-    "id": "tribe-httpsmunstergaaie-20270102-1400-fix-amp-res-carousel-2027-mcgrath-cup-limerick",
-    "score": "",
-    "search_index": "2027 mcgrath cup senior football 8211 tipperary limerick fix amp res carousel ardfinnan 2027 mcgrath cup senior football 8211 tipperary limerick fix amp res carousel ardfinnan",
-    "source": "scraper",
-    "status": "scheduled",
-    "time": "14:00",
-    "updated_at": "2026-12-24T22:31:23Z",
-    "venue": "Ardfinnan"
   },
   {
     "away": "Leitrim",
@@ -52,7 +24,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "17:00",
-    "updated_at": "2026-12-24T22:31:19Z",
+    "updated_at": "2026-12-25T13:07:37Z",
     "venue": "Connacht GAA Centre"
   },
   {
@@ -66,7 +38,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "13:00",
-    "updated_at": "2026-12-24T22:31:19Z",
+    "updated_at": "2026-12-25T13:07:37Z",
     "venue": "Connacht GAA Centre"
   },
   {
@@ -80,7 +52,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "13:30",
-    "updated_at": "2026-12-24T22:30:52Z",
+    "updated_at": "2026-12-25T13:07:10Z",
     "venue": "Find Insurance Owenbeg"
   },
   {
@@ -94,7 +66,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "13:30",
-    "updated_at": "2026-12-24T22:31:19Z",
+    "updated_at": "2026-12-25T13:07:37Z",
     "venue": "Connacht GAA Centre"
   },
   {
@@ -108,36 +80,8 @@
     "source": "scraper",
     "status": "FT",
     "time": "19:30",
-    "updated_at": "2026-12-24T22:30:52Z",
+    "updated_at": "2026-12-25T13:07:10Z",
     "venue": "Queens University, Belfast"
-  },
-  {
-    "away": "Cork",
-    "competition": "Football",
-    "date": "2027-01-06",
-    "home": "2027 McGrath Cup Senior Football &#8211; Clare",
-    "id": "tribe-httpsmunstergaaie-20270106-1900-football-2027-mcgrath-cup-cork",
-    "score": "",
-    "search_index": "2027 mcgrath cup senior football 8211 clare cork football clarecastle 2027 mcgrath cup senior football 8211 clare cork football clarecastle",
-    "source": "scraper",
-    "status": "scheduled",
-    "time": "19:00",
-    "updated_at": "2026-12-24T22:31:23Z",
-    "venue": "Clarecastle"
-  },
-  {
-    "away": "Waterford",
-    "competition": "Football",
-    "date": "2027-01-06",
-    "home": "2027 McGrath Cup Senior Football &#8211; Limerick",
-    "id": "tribe-httpsmunstergaaie-20270106-1900-football-2027-mcgrath-cup-waterford",
-    "score": "",
-    "search_index": "2027 mcgrath cup senior football 8211 limerick waterford football mick neville park rathkeale 2027 mcgrath cup senior football 8211 limerick waterford football mick neville park rathkeale",
-    "source": "scraper",
-    "status": "scheduled",
-    "time": "19:00",
-    "updated_at": "2026-12-24T22:31:23Z",
-    "venue": "Mick Neville Park Rathkeale"
   },
   {
     "away": "Derry / Antrim",
@@ -150,7 +94,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "19:30",
-    "updated_at": "2026-12-24T22:30:52Z",
+    "updated_at": "2026-12-25T13:07:10Z",
     "venue": "Ulster University, Belfast"
   }
 ]

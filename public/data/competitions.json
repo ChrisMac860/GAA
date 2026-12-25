@@ -26,19 +26,5 @@
     "name": "FBD Insurance Connacht GAA Senior Football Competition 2027 - League Division 1 - 2",
     "popularity": 110,
     "slug": "fbd-insurance-connacht-gaa-senior-football-competition-2027-league-division-1-2"
-  },
-  {
-    "first_kickoff": "2027-01-02T14:00:00Z",
-    "match_count": 2,
-    "name": "Fix &amp; Res Carousel",
-    "popularity": 0,
-    "slug": "fix-amp-res-carousel"
-  },
-  {
-    "first_kickoff": "2027-01-06T19:00:00Z",
-    "match_count": 2,
-    "name": "Football",
-    "popularity": 0,
-    "slug": "football"
   }
 ]
