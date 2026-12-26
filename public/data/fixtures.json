@@ -10,8 +10,36 @@
     "source": "scraper",
     "status": "FT",
     "time": "13:30",
-    "updated_at": "2026-12-25T22:30:09Z",
+    "updated_at": "2026-12-26T12:30:19Z",
     "venue": "Garvaghey"
+  },
+  {
+    "away": "Limerick",
+    "competition": "Fix &amp; Res Carousel",
+    "date": "2027-01-02",
+    "home": "2027 McGrath Cup Senior Football &#8211; Tipperary",
+    "id": "tribe-httpsmunstergaaie-20270102-1400-fix-amp-res-carousel-2027-mcgrath-cup-limerick",
+    "score": "",
+    "search_index": "2027 mcgrath cup senior football 8211 tipperary limerick fix amp res carousel ardfinnan 2027 mcgrath cup senior football 8211 tipperary limerick fix amp res carousel ardfinnan",
+    "source": "scraper",
+    "status": "scheduled",
+    "time": "14:00",
+    "updated_at": "2026-12-26T12:30:49Z",
+    "venue": "Ardfinnan"
+  },
+  {
+    "away": "Clare",
+    "competition": "Fix &amp; Res Carousel",
+    "date": "2027-01-02",
+    "home": "2027 McGrath Cup Senior Football &#8211; Kerry",
+    "id": "tribe-httpsmunstergaaie-20270102-1400-fix-amp-res-carousel-2027-mcgrath-cup-clare",
+    "score": "",
+    "search_index": "2027 mcgrath cup senior football 8211 kerry clare fix amp res carousel austin stack park tralee 2027 mcgrath cup senior football 8211 kerry clare fix amp res carousel austin stack park tralee",
+    "source": "scraper",
+    "status": "scheduled",
+    "time": "14:00",
+    "updated_at": "2026-12-26T12:30:49Z",
+    "venue": "Austin Stack Park Tralee"
   },
   {
     "away": "Leitrim",
@@ -24,7 +52,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "17:00",
-    "updated_at": "2026-12-25T22:30:36Z",
+    "updated_at": "2026-12-26T12:30:45Z",
     "venue": "Connacht GAA Centre"
   },
   {
@@ -38,7 +66,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "13:00",
-    "updated_at": "2026-12-25T22:30:36Z",
+    "updated_at": "2026-12-26T12:30:45Z",
     "venue": "Connacht GAA Centre"
   },
   {
@@ -52,7 +80,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "13:30",
-    "updated_at": "2026-12-25T22:30:09Z",
+    "updated_at": "2026-12-26T12:30:19Z",
     "venue": "Find Insurance Owenbeg"
   },
   {
@@ -66,7 +94,7 @@
     "source": "scraper",
     "status": "FT",
     "time": "13:30",
-    "updated_at": "2026-12-25T22:30:36Z",
+    "updated_at": "2026-12-26T12:30:45Z",
     "venue": "Connacht GAA Centre"
   },
   {
@@ -80,8 +108,36 @@
     "source": "scraper",
     "status": "FT",
     "time": "19:30",
-    "updated_at": "2026-12-25T22:30:09Z",
+    "updated_at": "2026-12-26T12:30:19Z",
     "venue": "Queens University, Belfast"
+  },
+  {
+    "away": "Cork",
+    "competition": "Fix &amp; Res Carousel",
+    "date": "2027-01-06",
+    "home": "2027 McGrath Cup Senior Football &#8211; Clare",
+    "id": "tribe-httpsmunstergaaie-20270106-1900-fix-amp-res-carousel-2027-mcgrath-cup-cork",
+    "score": "",
+    "search_index": "2027 mcgrath cup senior football 8211 clare cork fix amp res carousel clarecastle 2027 mcgrath cup senior football 8211 clare cork fix amp res carousel clarecastle",
+    "source": "scraper",
+    "status": "scheduled",
+    "time": "19:00",
+    "updated_at": "2026-12-26T12:30:49Z",
+    "venue": "Clarecastle"
+  },
+  {
+    "away": "Waterford",
+    "competition": "Fix &amp; Res Carousel",
+    "date": "2027-01-06",
+    "home": "2027 McGrath Cup Senior Football &#8211; Limerick",
+    "id": "tribe-httpsmunstergaaie-20270106-1900-fix-amp-res-carousel-2027-mcgrath-cup-waterford",
+    "score": "",
+    "search_index": "2027 mcgrath cup senior football 8211 limerick waterford fix amp res carousel mick neville park rathkeale 2027 mcgrath cup senior football 8211 limerick waterford fix amp res carousel mick neville park rathkeale",
+    "source": "scraper",
+    "status": "scheduled",
+    "time": "19:00",
+    "updated_at": "2026-12-26T12:30:49Z",
+    "venue": "Mick Neville Park Rathkeale"
   },
   {
     "away": "Derry / Antrim",
@@ -94,7 +150,49 @@
     "source": "scraper",
     "status": "FT",
     "time": "19:30",
-    "updated_at": "2026-12-25T22:30:09Z",
+    "updated_at": "2026-12-26T12:30:19Z",
     "venue": "Ulster University, Belfast"
+  },
+  {
+    "away": "Mayo",
+    "competition": "FBD Insurance Connacht GAA Senior Football Competition 2027 - League Division 1 - 2",
+    "date": "2027-01-09",
+    "home": "Sligo",
+    "id": "prov-httpsconnachtgaaiefixtures-results-20270109-1200-fbd-insurance-connacht-gaa-senior-football-competition-2027-league-division-1-2-sligo-mayo",
+    "score": "0-0 \u0013 0-0",
+    "search_index": "sligo mayo fbd insurance connacht gaa senior football competition 2027 - league division 1 - 2 tbc sligo mayo fbd insurance connacht gaa senior football competition 2027 - league division 1 - 2 tbc",
+    "source": "scraper",
+    "status": "FT",
+    "time": "12:00",
+    "updated_at": "2026-12-26T12:30:45Z",
+    "venue": "TBC"
+  },
+  {
+    "away": "Armagh/Monaghan/Cavan/Louth",
+    "competition": "2027 Ulster GAA Conor McGurk Cup - Cup Division 1 - Semi Final 1",
+    "date": "2027-01-09",
+    "home": "UU / Derry / Antrim",
+    "id": "prov-httpsulstergaaiefixtures-results-20270109-1330-2027-ulster-gaa-conor-mcgurk-cup-cup-division-1-semi-final-1-uu-derry-antrim-armaghmonaghanca",
+    "score": "0-0 \u0013 0-0",
+    "search_index": "uu derry antrim armagh monaghan cavan louth 2027 ulster gaa conor mcgurk cup - cup division 1 - semi final 1 tbc uu derry antrim armagh monaghan cavan louth 2027 ulster gaa conor mcgurk cup - cup division 1 - semi final 1 tbc",
+    "source": "scraper",
+    "status": "FT",
+    "time": "13:30",
+    "updated_at": "2026-12-26T12:30:19Z",
+    "venue": "TBC"
+  },
+  {
+    "away": "Donegal/Tyrone/Fermanagh",
+    "competition": "2027 Ulster GAA Conor McGurk Cup - Cup Division 1 - Semi Final 2",
+    "date": "2027-01-09",
+    "home": "Queens University / Down",
+    "id": "prov-httpsulstergaaiefixtures-results-20270109-1330-2027-ulster-gaa-conor-mcgurk-cup-cup-division-1-semi-final-2-queens-universit-donegaltyronefer",
+    "score": "0-0 \u0013 0-0",
+    "search_index": "queens university down donegal tyrone fermanagh 2027 ulster gaa conor mcgurk cup - cup division 1 - semi final 2 tbc queens university down donegal tyrone fermanagh 2027 ulster gaa conor mcgurk cup - cup division 1 - semi final 2 tbc",
+    "source": "scraper",
+    "status": "FT",
+    "time": "13:30",
+    "updated_at": "2026-12-26T12:30:19Z",
+    "venue": "TBC"
   }
 ]
