@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "away": "Annaghdown",
+    "competition": "Connacht GAA Special Second Team Competition 2026 - Cup Division 1 - Semi-Final 2",
+    "date": "2026-12-15",
+    "home": "Knockmore",
+    "id": "prov-httpsconnachtgaaiefixtures-results-20261215-2015-connacht-gaa-special-second-team-competition-2026-cup-division-1-semi-final-2-knockmore-annaghdown",
+    "score": "7-19 \u0013 0-11",
+    "search_index": "knockmore annaghdown connacht gaa special second team competition 2026 - cup division 1 - semi-final 2 connacht gaa centre knockmore annaghdown connacht gaa special second team competition 2026 - cup division 1 - semi-final 2 connacht gaa centre",
+    "source": "scraper",
+    "status": "FT",
+    "time": "20:15",
+    "updated_at": "2026-12-27T21:54:49Z",
+    "venue": "Connacht GAA Centre"
+  }
+]
