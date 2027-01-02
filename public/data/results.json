@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "away": "Fermanagh",
+    "competition": "2027 Ulster GAA Conor McGurk Cup - Cup Division 1 - Round 1",
+    "date": "2027-01-02",
+    "home": "Tyrone",
+    "id": "prov-httpsulstergaaiefixtures-results-20270102-1330-2027-ulster-gaa-conor-mcgurk-cup-cup-division-1-round-1-tyrone-fermanagh",
+    "score": "0-0 \u0013 0-0",
+    "search_index": "tyrone fermanagh 2027 ulster gaa conor mcgurk cup - cup division 1 - round 1 garvaghey tyrone fermanagh 2027 ulster gaa conor mcgurk cup - cup division 1 - round 1 garvaghey",
+    "source": "scraper",
+    "status": "FT",
+    "time": "13:30",
+    "updated_at": "2027-01-02T13:05:07Z",
+    "venue": "Garvaghey"
+  },
+  {
+    "away": "Leitrim",
+    "competition": "FBD Insurance Connacht GAA Senior Football Competition 2027 - League Division 1 - 1",
+    "date": "2027-01-02",
+    "home": "London",
+    "id": "prov-httpsconnachtgaaiefixtures-results-20270102-1700-fbd-insurance-connacht-gaa-senior-football-competition-2027-league-division-1-1-london-leitrim",
+    "score": "0-0 \u0013 0-0",
+    "search_index": "london leitrim fbd insurance connacht gaa senior football competition 2027 - league division 1 - 1 connacht gaa centre london leitrim fbd insurance connacht gaa senior football competition 2027 - league division 1 - 1 connacht gaa centre",
+    "source": "scraper",
+    "status": "FT",
+    "time": "17:00",
+    "updated_at": "2027-01-02T13:05:33Z",
+    "venue": "Connacht GAA Centre"
+  }
+]
